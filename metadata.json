@@ -1,0 +1,6 @@
+{
+  "name": "Harbor",
+  "description": "A unified social networking and real-time communication platform with instant messaging, voice notes, WebRTC audio and video calling, stories, reels, groups, events, marketplace, and admin controls.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation", "notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

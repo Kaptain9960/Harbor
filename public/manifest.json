@@ -1,0 +1,17 @@
+{
+  "name": "WeChat",
+  "short_name": "WeChat",
+  "description": "Social networking, instant messaging, voice notes, audio and video calling, stories, reels, and communities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F2FA",
+  "theme_color": "#7C1CFA",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
